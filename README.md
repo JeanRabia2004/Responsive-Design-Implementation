@@ -19,3 +19,11 @@ To give users a better understanding of the company’s background, an About sec
 A key part of the website is its responsive design. The layout automatically adjusts to different screens, ensuring a smooth browsing experience on mobile phones, tablets, and desktop devices. Images, text, and buttons adapt properly, making the site look professional on all platforms.
 
 Overall, the website provides a simple, functional, and professional online presence for the construction company, helping them effectively present their work and communicate with clients.
+
+
+##OUTPUT
+
+<img width="1910" alt="Image" src="https://github.com/user-attachments/assets/b311a088-258d-4135-ad8c-acfcd237904b" />
+
+<img width="633" alt="Image" src="https://github.com/user-attachments/assets/9dee38c8-3fe5-476b-987e-0eb5a9c0fae1" />
+
